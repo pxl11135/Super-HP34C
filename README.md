@@ -49,7 +49,7 @@ This is a conceptual architecture diagram, not a wiring schematic. The ACT emula
 | --- | --- |
 | Original calculator | HP-34C (1979) |
 | Microcontroller | Raspberry Pi Pico 2 W / RP2350 |
-| Default CPU clock | 24 MHz |
+| Cold-start CPU clock (V4.0.9.2) | 48 MHz |
 | Display | SSD1306, 128 × 32, I2C |
 | Keyboard | Original HP-34C keyboard matrix |
 | Enclosure | Original HP-34C case |
@@ -57,7 +57,7 @@ This is a conceptual architecture diagram, not a wiring schematic. The ACT emula
 | Interfaces | USB serial, Wi-Fi |
 | Storage | LittleFS |
 | Low-power mode | POWMAN with RAM retention |
-| Firmware milestone | V4.0.9.0 |
+| Firmware milestone | V4.0.9.2 (source revision) |
 
 ## Power management
 
@@ -93,7 +93,7 @@ Standby current was approximately 95% lower than the active current in this test
 | 8 | 9.2 |
 | 0 | 8.6 |
 
-Contrast 16 and a 24 MHz clock were selected as default settings. These measurements are from development tests; actual battery current depends on supply voltage, display contents and operating conditions. The contrast experiment and POWMAN test are separate measurements.
+Contrast 16 and 24 MHz were used in the development test; V4.0.9.2 cold-start clock is 48 MHz. These measurements are from development tests; actual battery current depends on supply voltage, display contents and operating conditions. The contrast experiment and POWMAN test are separate measurements.
 
 ## Hardware integration
 
@@ -146,3 +146,13 @@ The Super-HP34C hardware prototype is assembled and operational. Firmware, detai
 This independent project is inspired by Hewlett-Packard's classic calculator engineering. It is not affiliated with or endorsed by HP or Raspberry Pi.
 
 The original ACT emulator attribution and applicable software licenses are being verified. The HP calculator ROM is not included in this initial documentation release; redistribution rights must be established before any ROM publication. No new software license is asserted at this stage.
+
+## Technical documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Hardware and assembly](docs/HARDWARE.md)
+- [Power management](docs/POWER_MANAGEMENT.md)
+- [User manual](docs/USER_MANUAL.md)
+- [Wi-Fi Studio](docs/WIFI_STUDIO.md)
+- [Command reference](docs/COMMAND_REFERENCE.md)
+- [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
