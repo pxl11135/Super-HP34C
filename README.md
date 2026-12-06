@@ -1,5 +1,7 @@
 # Super-HP34C
 
+English | [日本語](README_JP.md)
+
 ### A 1979 Classic Reborn with Modern Technology
 
 A modern revival of the Hewlett-Packard HP-34C programmable RPN calculator using a Raspberry Pi Pico 2 W, an OLED display, ACT emulation, Wi-Fi and advanced power management.
