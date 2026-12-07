@@ -8,9 +8,25 @@ A modern revival of the Hewlett-Packard HP-34C programmable RPN calculator using
 
 <p align="center"><img src="images/super34c_front.webp" width="340" alt="Super HP-34C completed calculator"></p>
 
-## Project overview
+## The story behind Super-HP34C
 
-This project began as an attempt to bring a vintage HP-34C back to life. Rather than simply restoring the original electronics, the project evolved into a modern implementation that retains the original enclosure, keyboard and classic RPN operating experience while adding new capabilities.
+One day, I acquired a non-working HP-34C at an auction.
+
+After taking it apart and investigating the fault, I found that the calculator's processor LSI had failed. The LED display also appeared to have bubbles inside it, and only four of its ten digits still lit up. With replacement parts difficult to obtain, restoring the original electronics was no easy task.
+
+Yet there is something special about the build quality of classic HP calculators: the design of the enclosure, the tactile feel of the keys, and the solid presence of the calculator in your hand. It seemed far too good to leave unusable.
+
+I began to wonder: could I bring this calculator back to life as a practical instrument while preserving everything that made it so satisfying to use?
+
+I replaced the failed processor with a Raspberry Pi Pico 2 W, running the original HP-34C ROM through an ACT emulator, and substituted an OLED for the damaged LED display. The original enclosure and keyboard PCB were retained, without designing a custom replacement PCB.
+
+Initially, my goal was simply to make the calculator work again. As development progressed, however, I found that enhancing its capabilities with modern technology was even more rewarding than restoring it to its original specification.
+
+Faster calculations, low-power operation, Wi-Fi connectivity, a browser-based programming environment and a program library gradually became part of the project — capabilities beyond those available in 1979.
+
+And so **Super-HP34C** was born.
+
+The aim is to give a classic HP calculator a new lease of life through modern technology, while preserving its distinctive build quality and RPN operating experience.
 
 ## Features
 
@@ -137,6 +153,8 @@ Two vintage calculators were revived using modern microcontrollers, with differe
 | Wi-Fi | Yes | No |
 | Programmable calculator | Yes | No |
 
+Companion project: **[Super-HP31E](https://github.com/pxl11135/Super-HP31E)** — another revival, preserving the original red LED display.
+
 ## Project status and firmware
 
 The supplied V4.0.9.2 source archive is included without code changes. No new compilation or hardware validation was performed for this package.
@@ -157,3 +175,4 @@ Independent project, not endorsed by HP or Raspberry Pi. Original notices are re
 - [Wi-Fi Studio](docs/WIFI_STUDIO.md)
 - [Command reference](docs/COMMAND_REFERENCE.md)
 - [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
+- [Schematics and wiring](hardware/)
