@@ -1,0 +1,1 @@
+Bench keys: GP12/GP26 f (0061), GP12/GP27 g (0060), GP13/GP26 R/S (0100), GP13/GP27 SST (h 0220 then RCL 0221). In menus SST sends existing down action 0221. Existing four keys unchanged. No WiFi/APO changes. Compile and hardware test pending.

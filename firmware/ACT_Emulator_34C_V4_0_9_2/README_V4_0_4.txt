@@ -1,0 +1,1 @@
+V4.0.4: shared physical key decoding for extensions; + next/right, - previous/left, ENTER select, CLX back. SETUP ENTER cycles selected value. Deferred quiz/breakout menu launch. No filesystem or clock changes. Hardware testing pending.

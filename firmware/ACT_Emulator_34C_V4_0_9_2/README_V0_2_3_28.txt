@@ -1,0 +1,1 @@
+V0.2.3.28: V26 base, full 30-key matrix; removed bench-only SST mapping. ENTER startup chord moved to K5 C2. Physical mapping inferred from HP33C schematic, HP31E matrix and HP34C ROM positions; verify on actual hardware. USB, clock, APO, OLED unchanged. Built-in ROM loaded by boot(). No compile or hardware test performed.

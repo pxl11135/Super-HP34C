@@ -1,0 +1,1 @@
+V0.2.2.4: cold-start RPN stack reset via ROM CLX ENTER ENTER ENTER CLX after restoring CM. Existing CM format and library retained. No new flash writes on startup. Manual load retains prior behavior. LAST X, selective persistence, automatic STO saves and setup persistence are not implemented in this revision. Wi-Fi unchanged. Arduino compile and hardware tests required.

@@ -1,0 +1,1 @@
+Japanese responsive Studio UI. Instruction palette, editor line numbers, token validation, sample programs, remote keys, stack monitor, local text files. Existing AP and ROM key transfer unchanged. No readback or semantic verification. Progress indicator is indeterminate. Arduino compile and hardware test required.

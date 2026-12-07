@@ -1,0 +1,1 @@
+V4.0.7: three-row PRGM view. Neighbor steps are probed using original ROM BST/SST with full ACT snapshot restoration. Unknown/boundary rows blank; shift pending suppresses probes and shows inverse shift at top right. RUN display and MANT unchanged. Arduino build and hardware testing pending.

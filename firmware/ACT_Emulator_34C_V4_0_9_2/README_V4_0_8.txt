@@ -1,0 +1,1 @@
+V4.0.8: 1S LiPo direct VSYS, ADC3 GPIO29, nominal divider 3:1. RUN header battery 0-4 bars; U = VSYS >4.35V (not direct USB detection); ? = WiFi powered/measurement unavailable. No sampling in APO; PRGM three lines unchanged. Y header shortened to 8 characters. Serial battery command. No charge control or discharge protection. Arduino build and hardware test not performed.

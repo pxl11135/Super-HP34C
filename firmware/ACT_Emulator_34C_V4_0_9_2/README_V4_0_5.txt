@@ -1,0 +1,1 @@
+V4.0.5: OLED shift indicators only. f=S7, g=S14 (priority over S7), h=P=9. Inverted 6x8 cell in RUN and PRGM. No changes to key handling, ROM, memory, APO, Wi-Fi or program editor. Host ACT core checked; Arduino build and hardware not tested.

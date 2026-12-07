@@ -1,0 +1,1 @@
+V0.2.3.14 experimental: deferred Wi-Fi ON/OFF requests from physical menu and USB. Physical requests wait for key release; dispatch at top-level loop, before HTTP polling. Pending requests block APO. Diagnostic queue/dispatch/return logs and request field in wifi status. Existing Wi-Fi implementation, ROM, GP2, OLED and storage unchanged. Not compiled or hardware tested.

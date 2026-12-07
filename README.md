@@ -137,15 +137,16 @@ Two vintage calculators were revived using modern microcontrollers, with differe
 | Wi-Fi | Yes | No |
 | Programmable calculator | Yes | No |
 
-## Project status
+## Project status and firmware
 
-The Super-HP34C hardware prototype is assembled and operational. Firmware, detailed wiring documentation, operating instructions and example programs are being prepared for publication.
+The supplied V4.0.9.2 source archive is included without code changes. No new compilation or hardware validation was performed for this package.
+
+- [Firmware](firmware/ACT_Emulator_34C_V4_0_9_2/)
+- [Build and installation](docs/INSTALL.md)
 
 ## Acknowledgments and licensing
 
-This independent project is inspired by Hewlett-Packard's classic calculator engineering. It is not affiliated with or endorsed by HP or Raspberry Pi.
-
-The original ACT emulator attribution and applicable software licenses are being verified. The HP calculator ROM is not included in this initial documentation release; redistribution rights must be established before any ROM publication. No new software license is asserted at this stage.
+Independent project, not endorsed by HP or Raspberry Pi. Original notices are retained. ROM redistribution, GPL compatibility and converted TODAY data permissions remain unresolved. Keep the repository private pending clearance.
 
 ## Technical documentation
 

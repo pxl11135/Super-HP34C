@@ -1,0 +1,1 @@
+Bench clock test: clock 150/100/48/24/12/default/status. RAM only. WiFi must be off; restore default before WiFi. panel on/off controls OLED without stopping ACT. Use apo off for active measurements, apo on afterwards. 12 MHz XOSC, 24 MHz PLL USB divided by 2; other rates SDK PLL. Build and hardware testing pending.

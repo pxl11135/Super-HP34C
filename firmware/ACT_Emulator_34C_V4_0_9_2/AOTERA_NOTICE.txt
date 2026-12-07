@@ -1,0 +1,6 @@
+問題: あおてら！ クイズ問題集 https://github.com/ihayato/aotera-quiz
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.ja
+© 2026 合同会社日本の田舎は資本主義のフロンティアだ
+2026.12.03版 理系 maru 全3705問を抽出し難易度順に並べ、格納形式を変換。問題・正解・解説原文は変更なし。
+
+V0.2.3.7: 理系四択1000問追加（難易度各200問、選択肢を固定乱順に変更）。原文・正解は維持。

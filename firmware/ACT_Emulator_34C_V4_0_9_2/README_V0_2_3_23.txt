@@ -1,0 +1,1 @@
+Experimental HP34C ROM handshake. Fixed tap delays removed. keyperf on/off/status. PRE/HOLD/POST are bounded by 30000 words each, not fixed delays. No automatic retry. Long-running programs and error recovery require hardware validation. APO, WiFi, clock and OLED unchanged.

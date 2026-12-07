@@ -1,0 +1,2 @@
+V0.2.3.13
+Based on V0.2.3.12. Static menus use independent idle timing; stack view retains ROM wait check. Wi-Fi active, transition or non-OFF radio mode inhibits APO, including final sleep check and animation. Shared Wi-Fi startup restores panel power; stop resets idle timer. HTTP polling and cooperative yield during Wi-Fi operation. GP2 positive logic, OLED, ROM and flash format unchanged. No compilation or hardware test performed.

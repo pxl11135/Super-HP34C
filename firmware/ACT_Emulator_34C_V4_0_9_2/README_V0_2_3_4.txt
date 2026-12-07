@@ -1,0 +1,1 @@
+UTF-8 Japanese font test. Set Tera Term send/receive UTF-8. Calculator RUN, Wi-Fi OFF, 32 layout. jp show <text> displays two lines, ENTER or jp next advances, CLX or calc exits. Existing jp test retained. Input limit 100 bytes including command. Font data const, no runtime flash writes. Missing glyphs shown as boxes. Font license in FONT_LICENSE.txt. Hardware compile not tested.

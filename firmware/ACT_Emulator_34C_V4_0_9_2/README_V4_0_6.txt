@@ -1,0 +1,1 @@
+V4.0.6: Physical RUN-mode h+ENTER (MANT) retains F_KEY after ROM dispatch until debounced release. OLED refreshes during hold. Mode switch or ACT fault aborts hold. Serial/Wi-Fi commands remain tap-based; application command processing resumes after release. No ROM, storage, PRGM or battery changes. Arduino build and hardware test pending.

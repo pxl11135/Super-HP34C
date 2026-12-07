@@ -1,0 +1,1 @@
+V0.1.5: default SH1106 128x64 with top 32 rows only. oled 32sim / oled 32 (native SSD1306) / oled 64. Program listing uses observed display steps, not direct RAM read; unknown instructions show ?. Neighbors not yet visited may be blank. No flash save, stack or setup yet. 9600 baud. Hardware compilation not verified.

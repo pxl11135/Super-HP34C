@@ -1,0 +1,1 @@
+ENGINEERING: e24, rfinder, rfind 10200 (ohms), rfind 10.2k. Lowercase m means mega in rfind. E24 1 ohm to 10 Mohm; all 7 topologies, top 10 nominal error, fewer parts on ties. SST/BST or bench 2/+ browse. CLX back, ENTER search. Physical numeric input requires full matrix; bench only 2 available. Existing CM unchanged. No Arduino build or hardware test.

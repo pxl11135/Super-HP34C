@@ -1,0 +1,1 @@
+V0.2.3.26: 24 MHz uses PLL_SYS 48 MHz divided by two, not PLL_USB. Startup 24 MHz and contrast 16 retained. APO and key handling unchanged. Test cold boot USB with SAFE mode first. Build and hardware tests pending.

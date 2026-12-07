@@ -1,0 +1,1 @@
+V4.0.9.2: 32-row calculator numeric glyph height reduced from 21 to 18 pixels, bottom aligned. Header unchanged. 64-row glyph geometry unchanged. APO and other functions unchanged. Not compiled or hardware tested.

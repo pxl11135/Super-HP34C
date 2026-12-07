@@ -1,0 +1,1 @@
+GP22 physical PGM/RUN switch to 3V3; INPUT_PULLDOWN. HIGH=PGM, LOW=RUN. Reverse PGM_SWITCH_HIGH if needed. 20 ms debounce. Boot reads switch; loop polls after dormant wake. Wake remains physical keyboard only. Serial/Studio commands retained; switch changes override mode. Existing PRGM->RUN save retained. No other intended feature changes. Build and hardware test required.

@@ -1,0 +1,1 @@
+Experimental RP2350 XOSC DORMANT, SRAM retained. No low-clock standby. All matrix rows low, five columns wake on low/falling edge. USB disconnect/reconnect; physical key only. Reopen terminal after wake. Random eyes unchanged. No flash writes added. Not compiled or hardware tested. Use apo off to disable. Test with apo now.

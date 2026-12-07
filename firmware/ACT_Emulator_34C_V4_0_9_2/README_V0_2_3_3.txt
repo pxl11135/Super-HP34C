@@ -1,0 +1,1 @@
+JP test: from calculator RUN, Wi-Fi OFF, enter jp test. ENTER advances, CLX/calc exits. 60-second timeout. Fixed bitmap pages, not a general Japanese renderer. Noto Sans CJK JP rasterized test text. OLED initialization unchanged. No hardware compile test.

@@ -1,0 +1,1 @@
+V0.2.1: server-side preflight /validate, serial diagnostics, line and token index, HTTP errors, no-store HTML. Idle autosave disabled; PRGM->RUN and explicit save retained. Existing CM snapshot format unchanged; stack still restored from saved snapshot. No semantic readback or transactional rollback. Refresh browser after upload. Arduino build and hardware not tested.

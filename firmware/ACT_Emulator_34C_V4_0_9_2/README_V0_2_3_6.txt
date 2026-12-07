@@ -1,0 +1,2 @@
+QUIZ: Wi-Fi OFF, RUN, 32 layout. Serial quiz or startup ENTER menu -> QUIZ.
++ / 2 select level 0(all)..5; ENTER start. ENTER reads all question pages, then answer screen. + true, 2 false. ENTER reads explanation pages then next question. CLX/calc exits. 60s inactivity returns to calculator. 10 distinct random questions per game. No flash writes. Aotera 2026.12.03 science true/false 3705 questions, see AOTERA_NOTICE.txt and AOTERA_LICENSE.txt. Original notes absent for some questions. Existing font extended for missing characters. Hardware compilation not tested.

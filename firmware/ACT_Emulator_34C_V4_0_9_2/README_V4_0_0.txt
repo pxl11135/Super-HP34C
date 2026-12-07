@@ -1,0 +1,1 @@
+V4.0.0 based on V0.2.3.29. GP2 INPUT_PULLUP: open PGM, grounded RUN. Calculator header reads ROM S7/S14, packed Y and RAM 0x1f sign nibble. PGM header plus current/next program lines. Clock, USB, APO, key handshake unchanged. Hardware and compilation not tested.

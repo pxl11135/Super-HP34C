@@ -1,0 +1,1 @@
+V4.0.9.1: POWMAN is the default APO mode on cold boot. APO enabled, timeout 60 seconds unchanged. apo deep / apo safe remain available. No changes to power-down or restore logic. Not compiled or hardware tested.

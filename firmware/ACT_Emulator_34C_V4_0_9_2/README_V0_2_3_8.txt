@@ -1,0 +1,1 @@
+Cold start OLED blanking test. Early SH1106 display OFF and 132x64 RAM clear before library begin; blank again after begin; first frame before display ON. Existing OLED geometry, APO, WiFi commands and other functions unchanged. Library begin may internally enable display; pre-init hardware flash cannot be guaranteed eliminated. Not compiled or hardware tested here.
